@@ -1,0 +1,16 @@
+{
+    "name": "explorer-backend",
+    "version": "1.0.0",
+    "type": "module",
+        "scripts": {
+        "dev": "bun run src/index.ts",
+        "start": "bun run src/index.ts"
+        },
+
+    "dependencies": {
+    "@elysiajs/node": "^0.0.0",
+    "elysia": "^0.5.0",
+    "pg": "^8.11.0",
+    "zod": "^3.21.4"
+    }
+}
